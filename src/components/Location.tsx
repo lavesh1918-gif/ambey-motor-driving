@@ -1,6 +1,7 @@
 import React from 'react';
 import { BUSINESS_INFO } from '../data/content';
 import { MapPin, Navigation, Phone, MessageCircle, ExternalLink, CheckCircle } from 'lucide-react';
+import { CommutesDestinations } from './CommutesDestinations';
 
 export const Location: React.FC = () => {
   return (
@@ -31,7 +32,7 @@ export const Location: React.FC = () => {
                   Driving Academy Address
                 </span>
                 <h3 className="text-2xl font-black font-['Outfit'] text-neutral-900">
-                  SHREE AMBHEY MOTOR DRIVING
+                  SATISH SHREE AMBEY MOTOR DRIVING
                 </h3>
 
                 <div className="mt-5 p-4 rounded-2xl bg-neutral-50 border border-neutral-200/90 space-y-2">
@@ -98,7 +99,7 @@ export const Location: React.FC = () => {
             {/* Interactive Map Visual */}
             <div className="lg:col-span-6 bg-neutral-100 min-h-[340px] relative border-t lg:border-t-0 lg:border-l border-neutral-200 flex flex-col">
               <iframe
-                title="Google Maps Location of Shree Ambhey Motor Driving, Jaipur"
+                title="Google Maps Location of Satish Shree Ambey Motor Driving, Jaipur"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113915.20173673733!2d75.7196024972656!3d26.885141699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db673752e5057%3A0x889dc6881775f0a0!2sJaipur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                 className="w-full h-full min-h-[340px] border-0"
                 allowFullScreen={false}
@@ -120,6 +121,11 @@ export const Location: React.FC = () => {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* Commutes and Destinations Estimate Widget */}
+        <div className="max-w-5xl mx-auto">
+          <CommutesDestinations />
         </div>
       </div>
     </section>

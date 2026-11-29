@@ -79,7 +79,7 @@ export const PracticeVisuals: React.FC = () => {
           </h2>
 
           <p className="mt-3 text-base text-neutral-600 leading-relaxed">
-            Shree Ambhey Motor Driving mein theoretical baatein kam aur actual practical vehicle control aur road skills par maximum focus hota hai. Yeh 10 core practical areas aapko 15 days ke dauran sikhaye jaate hain.
+            Satish Shree Ambey Motor Driving mein theoretical baatein kam aur actual practical vehicle control aur road skills par maximum focus hota hai. Yeh 10 core practical areas aapko 15 days ke dauran sikhaye jaate hain.
           </p>
         </div>
 

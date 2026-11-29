@@ -10,7 +10,7 @@ export const Logo: React.FC<LogoProps> = ({ variant = 'light', className = '' })
 
   return (
     <div className={`flex items-center gap-2 select-none ${className}`}>
-      {/* Official Uploaded Logo: Shree Ambhey Motor Driving */}
+      {/* Official Uploaded Logo: Satish Shree Ambey Motor Driving */}
       <div
         className={`relative flex items-center justify-center transition-transform duration-200 group-hover:scale-[1.02] ${
           isDark
@@ -20,7 +20,7 @@ export const Logo: React.FC<LogoProps> = ({ variant = 'light', className = '' })
       >
         <img
           src="/assets/shree-ambhey-logo.png"
-          alt="Shree Ambhey Motor Driving School Jaipur Official Logo"
+          alt="Satish Shree Ambey Motor Driving School Jaipur Official Logo"
           width="240"
           height="44"
           className="h-9 sm:h-10 md:h-11 w-auto max-w-[200px] sm:max-w-[230px] md:max-w-[260px] object-contain"

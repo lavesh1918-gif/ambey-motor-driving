@@ -68,7 +68,7 @@ export const LicenceGuidance: React.FC = () => {
               Honest & Transparent Regulatory Disclaimer:
             </strong>
             <p className="leading-relaxed text-amber-900/90">
-              Shree Ambhey Motor Driving sirf practical training aur licence application process ke regarding educational guidance provide karta hai. Licence approval, test clearance aur eligibility entirely Transport Department (RTO) Rajasthan aur applicable motor vehicle rules par depend karta hai.
+              Satish Shree Ambey Motor Driving sirf practical training aur licence application process ke regarding educational guidance provide karta hai. Licence approval, test clearance aur eligibility entirely Transport Department (RTO) Rajasthan aur applicable motor vehicle rules par depend karta hai.
             </p>
           </div>
         </div>

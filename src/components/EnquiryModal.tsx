@@ -17,7 +17,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ isOpen, onClose }) =
 
   const handleWhatsAppSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const msg = `Hello Shree Ambhey Motor Driving, mujhe ₹3,000 Master Course mein admission lena hai.
+    const msg = `Hello Satish Shree Ambey Motor Driving, mujhe ₹3,000 Master Course mein admission lena hai.
 Name: ${name || 'Interested Learner'}
 Phone: ${phone || 'Not provided'}
 Slot: ${preferredSlot}

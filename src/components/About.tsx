@@ -104,7 +104,7 @@ export const About: React.FC = () => {
           <div className="lg:col-span-7 order-1 lg:order-2 text-left">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-red-50 text-red-600 text-xs font-bold uppercase tracking-wider mb-3">
               <HeartHandshake className="w-3.5 h-3.5" />
-              <span>About Shree Ambhey Motor Driving</span>
+              <span>About Satish Shree Ambey Motor Driving</span>
             </div>
 
             {/* Exact Required Heading */}
@@ -115,7 +115,7 @@ export const About: React.FC = () => {
             {/* Exact Required Copy */}
             <div className="mt-6 space-y-4 text-neutral-700 text-base sm:text-lg leading-relaxed">
               <p>
-                Achhi driving ke liye vehicle control, road awareness aur regular practical practice zaroori hai. Shree Ambhey Motor Driving ka focus practical training ke through driving confidence develop karne par hai.
+                Achhi driving ke liye vehicle control, road awareness aur regular practical practice zaroori hai. Satish Shree Ambey Motor Driving ka focus practical training ke through driving confidence develop karne par hai.
               </p>
               <p className="text-sm sm:text-base text-neutral-600">
                 Hamara objective har student ko road par calm, safe aur independent driver banana hai. Initial clutch-accelerator balance se lekar busy market turns aur parking tak, har skill systematic real-world practice ke zariye sikhayi jaati hai.

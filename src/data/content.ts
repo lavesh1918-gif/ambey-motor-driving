@@ -1,8 +1,8 @@
 import { GalleryItem, FeatureItem, FAQItem, TrainingStep, PracticeTopic } from '../types';
 
 export const BUSINESS_INFO = {
-  name: 'SHREE AMBHEY MOTOR DRIVING',
-  shortName: 'Shree Ambhey',
+  name: 'SATISH SHREE AMBEY MOTOR DRIVING',
+  shortName: 'Satish Shree Ambey',
   phone: '7300436787',
   formattedPhone: '+91 73004 36787',
   address: 'P-19, Durga Vihar B, Nangal Jaisa Bhora Niwaru Road Jaipur, Rajasthan, India',
@@ -19,7 +19,7 @@ export const BUSINESS_INFO = {
   ],
   callUrl: 'tel:7300436787',
   whatsappUrl:
-    'https://wa.me/917300436787?text=Hello%2C%20mujhe%20Shree%20Ambhey%20Motor%20Driving%20ke%20%E2%82%B93000%20Master%20Course%20ke%20baare%20mein%20details%20chahiye.',
+    'https://wa.me/917300436787?text=Hello%2C%20mujhe%20Satish%20Shree%20Ambey%20Motor%20Driving%20ke%20%E2%82%B93000%20Master%20Course%20ke%20baare%20mein%20details%20chahiye.',
   mapsUrl: 'https://maps.app.goo.gl/uSvBqygcH62zTrTd9',
   lotusWebStudioUrl: 'https://lotuswebstudio.netlify.app/',
   lotusPhone: '+91 9983992084',
@@ -174,7 +174,7 @@ export const PRACTICE_TOPICS: PracticeTopic[] = [
     title: 'Parking Practice',
     hindiTitle: 'Perpendicular & Parallel Parking',
     category: 'Precision Maneuvers',
-    description: 'Car parking beginners ke liye sabse intimidating lagti hai. Shree Ambhey mein learners ko side reference points aur steering locking angles se accurate parking sikhayi jaati hai.',
+    description: 'Car parking beginners ke liye sabse intimidating lagti hai. Satish Shree Ambey Motor Driving mein learners ko side reference points aur steering locking angles se accurate parking sikhayi jaati hai.',
     keyRule: 'Use side mirrors to judge kerb distance & maintain 1.5 ft buffer',
     iconName: 'ParkingSquare',
     tips: [
@@ -286,7 +286,7 @@ export const FAQS: FAQItem[] = [
     id: 'faq-4',
     question: 'Kya free doorstep pickup available hai? (Driving classes with pickup Jaipur)',
     answer:
-      'Haan, Shree Ambhey Motor Driving ke Master Course learners ke liye doorstep Free Pickup facility available hai training sessions ke batch timing par.',
+      'Haan, Satish Shree Ambey Motor Driving ke Master Course learners ke liye doorstep Free Pickup facility available hai training sessions ke batch timing par.',
   },
   {
     id: 'faq-5',
@@ -316,7 +316,7 @@ export const FAQS: FAQItem[] = [
     id: 'faq-9',
     question: 'Driving school ki location kahan hai? (Niwaru Road, Durga Vihar B)',
     answer:
-      'Shree Ambhey Motor Driving P-19, Durga Vihar B, Nangal Jaisa Bhora, Niwaru Road, Jaipur, Rajasthan par situated hai. Google Maps par verified location ke sath direct navigation available hai.',
+      'Satish Shree Ambey Motor Driving P-19, Durga Vihar B, Nangal Jaisa Bhora, Niwaru Road, Jaipur, Rajasthan par situated hai. Google Maps par verified location ke sath direct navigation available hai.',
   },
   {
     id: 'faq-10',

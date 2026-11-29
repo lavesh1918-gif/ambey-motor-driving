@@ -39,7 +39,7 @@ export const WhyChooseUs: React.FC = () => {
                 <div className="p-3.5 rounded-xl bg-red-50/80 border border-red-200">
                   <div className="text-xs font-bold text-red-700 uppercase tracking-wider flex items-center gap-1.5 mb-1">
                     <Check className="w-3.5 h-3.5 text-red-600" />
-                    <span>Shree Ambhey Practical Training</span>
+                    <span>Satish Shree Ambey Practical Training</span>
                   </div>
                   <p className="text-xs text-neutral-800 font-medium">
                     Day 1 se dual-pedal safety ke sath actual Jaipur road par direct real-world practice.
@@ -76,11 +76,11 @@ export const WhyChooseUs: React.FC = () => {
             </div>
 
             <h2 className="text-3xl sm:text-4xl font-extrabold font-['Outfit'] text-neutral-900 tracking-tight">
-              Why Learners Choose Shree Ambhey Car Driving School in Jaipur
+              Why Learners Choose Satish Shree Ambey Motor Driving in Jaipur
             </h2>
 
             <p className="mt-3 text-sm sm:text-base text-neutral-600">
-              Shree Ambhey Motor Driving mein hum theory ke bajaye direct road exposure aur patient guidance ko sabse badi priority maante hain.
+              Satish Shree Ambey Motor Driving mein hum theory ke bajaye direct road exposure aur patient guidance ko sabse badi priority maante hain.
             </p>
 
             {/* List of 6 points */}

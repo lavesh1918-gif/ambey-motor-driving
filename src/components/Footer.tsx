@@ -48,7 +48,7 @@ export const Footer: React.FC = () => {
             <Logo variant="dark" />
 
             <p className="mt-4 text-xs sm:text-sm text-neutral-400 max-w-sm leading-relaxed">
-              Shree Ambhey Motor Driving provides structured 15 Days practical driving training with daily road
+              Satish Shree Ambey Motor Driving provides structured 15 Days practical driving training with daily road
               practice, free pickup and patient instruction in Jaipur.
             </p>
 

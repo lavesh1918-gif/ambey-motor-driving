@@ -63,10 +63,10 @@
     <path d="M 618 488 L 652 498 L 658 502 L 624 492 Z" fill="#ffffff" />
   </g>
 
-  <!-- Brand Typography: SHREE AMBHEY -->
+  <!-- Brand Typography: SATISH SHREE AMBEY -->
   <g id="brand-text" transform="translate(0, 50)">
-    <text x="400" y="540" text-anchor="middle" font-family="'Arial Black', 'Impact', 'Outfit', sans-serif" font-weight="900" font-size="74" fill="#D32328" letter-spacing="2">
-      SHREE AMBHEY
+    <text x="400" y="540" text-anchor="middle" font-family="'Arial Black', 'Impact', 'Outfit', sans-serif" font-weight="900" font-size="56" fill="#D32328" letter-spacing="1">
+      SATISH SHREE AMBEY
     </text>
 
     <!-- Subtitle: — MOTOR DRIVING — -->

@@ -64,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
             href="/"
             onClick={(e) => handleLinkClick(e, '#home', '/')}
             className="group flex items-center focus:outline-none focus:ring-2 focus:ring-red-500 rounded-lg"
-            aria-label="Shree Ambhey Motor Driving Home"
+            aria-label="Satish Shree Ambey Motor Driving Home"
           >
             <Logo variant="light" />
           </a>
@@ -95,7 +95,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
             <a
               href={BUSINESS_INFO.callUrl}
               className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-extrabold text-white bg-red-600 hover:bg-red-700 shadow-md hover:shadow-lg rounded-xl transition-all cursor-pointer active:scale-95"
-              aria-label={`Call Shree Ambhey Motor Driving at ${BUSINESS_INFO.phone}`}
+              aria-label={`Call Satish Shree Ambey Motor Driving at ${BUSINESS_INFO.phone}`}
             >
               <Phone className="w-4 h-4 text-white animate-pulse" />
               <span>Call Now: {BUSINESS_INFO.phone}</span>

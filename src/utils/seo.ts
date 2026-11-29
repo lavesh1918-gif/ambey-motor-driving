@@ -10,9 +10,9 @@ export const SITE_DOMAIN = 'https://shree-ambey-motor-driving-school.com';
 
 export const ROUTES_METADATA: Record<string, PageMeta> = {
   '/': {
-    title: 'Shree Ambhey Motor Driving | Car Driving School in Jaipur',
+    title: 'Satish Shree Ambey Motor Driving | Car Driving School in Jaipur',
     description:
-      'Shree Ambhey Motor Driving in Jaipur offers a 15 Days Master Driving Course for ₹3,000 with daily ~8 km practical training, free doorstep pickup, and licence guidance.',
+      'Satish Shree Ambey Motor Driving in Jaipur offers a 15 Days Master Driving Course for ₹3,000 with daily ~8 km practical training, free doorstep pickup, and licence guidance.',
     canonicalPath: '/',
     targetSectionId: 'home',
     keywords: [
@@ -23,9 +23,9 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/about': {
-    title: 'About Us | Shree Ambhey Motor Driving School Jaipur',
+    title: 'About Us | Satish Shree Ambey Motor Driving Jaipur',
     description:
-      'Learn about Shree Ambhey Motor Driving Academy in Jaipur, guided by experienced instructor Satyanarayan Sharma with beginner-friendly practical training.',
+      'Learn about Satish Shree Ambey Motor Driving Academy in Jaipur, guided by experienced instructor Satyanarayan Sharma with beginner-friendly practical training.',
     canonicalPath: '/about',
     targetSectionId: 'about',
     keywords: [
@@ -35,7 +35,7 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/course': {
-    title: '15 Days Master Driving Course (₹3,000) | Shree Ambhey Motor Driving Jaipur',
+    title: '15 Days Master Driving Course (₹3,000) | Satish Shree Ambey Motor Driving Jaipur',
     description:
       'Enroll in our 15 Days Master Driving Course in Jaipur for ₹3,000. Includes daily ~8 km road practice, dual-control safety, free pickup, and licence advisory.',
     canonicalPath: '/course',
@@ -48,7 +48,7 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/services': {
-    title: 'Car Driving Classes & Training Services in Jaipur | Shree Ambhey',
+    title: 'Car Driving Classes & Training Services in Jaipur | Satish Shree Ambey Motor Driving',
     description:
       'Explore practical driving training services in Jaipur: clutch control, steering precision, reverse parking, colony driving, and learner licence assistance.',
     canonicalPath: '/services',
@@ -60,7 +60,7 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/training': {
-    title: 'Practical Driving Training & Lessons Jaipur | Shree Ambhey Motor Driving',
+    title: 'Practical Driving Training & Lessons Jaipur | Satish Shree Ambey Motor Driving',
     description:
       'Master 10 practical driving topics including steering control, ABC pedals, gear shifting, parallel parking, and traffic navigation on Jaipur roads.',
     canonicalPath: '/training',
@@ -72,9 +72,9 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/pickup': {
-    title: 'Free Doorstep Pickup Driving Classes Jaipur | Shree Ambhey Motor Driving',
+    title: 'Free Doorstep Pickup Driving Classes Jaipur | Satish Shree Ambey Motor Driving',
     description:
-      'Enjoy hassle-free doorstep pickup facility for daily driving classes in Jaipur with Shree Ambhey Motor Driving Academy.',
+      'Enjoy hassle-free doorstep pickup facility for daily driving classes in Jaipur with Satish Shree Ambey Motor Driving Academy.',
     canonicalPath: '/pickup',
     targetSectionId: 'pickup',
     keywords: [
@@ -83,7 +83,7 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/licence': {
-    title: 'Driving Licence Guidance & RTO Test Advisory Jaipur | Shree Ambhey',
+    title: 'Driving Licence Guidance & RTO Test Advisory Jaipur | Satish Shree Ambey Motor Driving',
     description:
       'Get clear guidance and assistance for learner licence applications and RTO driving test preparation in Jaipur.',
     canonicalPath: '/licence',
@@ -95,9 +95,9 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/location': {
-    title: 'Driving School Location Niwaru Road Jaipur | Shree Ambhey Motor Driving',
+    title: 'Driving School Location Niwaru Road Jaipur | Satish Shree Ambey Motor Driving',
     description:
-      'Find Shree Ambhey Motor Driving at P-19, Durga Vihar B, Nangal Jaisa Bhora Niwaru Road, Jaipur. Easy access and Google Maps navigation.',
+      'Find Satish Shree Ambey Motor Driving at P-19, Durga Vihar B, Nangal Jaisa Bhora Niwaru Road, Jaipur. Easy access and Google Maps navigation.',
     canonicalPath: '/location',
     targetSectionId: 'location',
     keywords: [
@@ -106,7 +106,7 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/faq': {
-    title: 'Driving School FAQs & Fees | Shree Ambhey Motor Driving Jaipur',
+    title: 'Driving School FAQs & Fees | Satish Shree Ambey Motor Driving Jaipur',
     description:
       'Got questions about course fees (₹3,000), 15-day schedule, daily km, pickup, or licence support? Read our driving school FAQs.',
     canonicalPath: '/faq',
@@ -117,9 +117,9 @@ export const ROUTES_METADATA: Record<string, PageMeta> = {
     ],
   },
   '/contact': {
-    title: 'Contact Shree Ambhey Motor Driving Jaipur | Call 7300436787',
+    title: 'Contact Satish Shree Ambey Motor Driving Jaipur | Call 7300436787',
     description:
-      'Contact Shree Ambhey Motor Driving Academy in Jaipur. Call or WhatsApp 7300436787 to book your 15 Days Master Driving Course batch.',
+      'Contact Satish Shree Ambey Motor Driving Academy in Jaipur. Call or WhatsApp 7300436787 to book your 15 Days Master Driving Course batch.',
     canonicalPath: '/contact',
     targetSectionId: 'contact',
     keywords: [
@@ -155,9 +155,9 @@ export function getMetaForPath(pathname: string): PageMeta {
   const resolved = ROUTE_ALIASES[normalized] || normalized;
   return (
     ROUTES_METADATA[resolved] || {
-      title: 'Shree Ambhey Motor Driving | Car Driving School in Jaipur',
+      title: 'Satish Shree Ambey Motor Driving | Car Driving School in Jaipur',
       description:
-        'Shree Ambhey Motor Driving in Jaipur offers a 15 Days Master Driving Course for ₹3,000 with daily practical training, free pickup and licence guidance.',
+        'Satish Shree Ambey Motor Driving in Jaipur offers a 15 Days Master Driving Course for ₹3,000 with daily practical training, free pickup and licence guidance.',
       canonicalPath: '/',
       targetSectionId: 'home',
     }

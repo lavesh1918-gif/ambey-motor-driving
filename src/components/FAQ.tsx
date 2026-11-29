@@ -23,7 +23,7 @@ export const FAQ: React.FC = () => {
           </h2>
 
           <p className="mt-3 text-sm sm:text-base text-neutral-600">
-            Shree Ambhey Motor Driving ke Master Course, duration, pickup aur training ke baare mein zaroori sawaal.
+            Satish Shree Ambey Motor Driving ke Master Course, duration, pickup aur training ke baare mein zaroori sawaal.
           </p>
         </div>
 
